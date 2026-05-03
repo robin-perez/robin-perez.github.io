@@ -1,0 +1,122 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    --color1: rgb(244, 16, 16);
+    --color2: rgb(4, 138, 241);
+    --color3: rgb(6, 194, 6);
+    --color4: white;
+}
+#principal{
+    width: 100%;
+    background-image: url(img/fondo.jpg);
+    padding: 40px;
+}
+#cabecera{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+#cabecera h1{
+    background-color: rgb(248, 245, 240);
+    color:rgb(36, 220, 220);
+    text-shadow: 2px 2px 9px black;
+}
+.nombre{
+    text-align: right;
+    float: right;
+    padding: 5px;
+    display: inline-block;
+    background-color: aliceblue;
+    font-family:serif;
+}
+#cabecera img{
+    padding: 10px;
+    height: 120px;
+    width: 120px;
+    border-radius: 100px;
+}
+.subtitulos{
+    margin: 10px;
+    padding: 5px;
+    text-decoration: underline;
+    text-align: left;
+    font-family: "Montserrat", sans-serif;
+}
+.contenido1{
+    border: 2px solid black;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+.contenido2{
+    border: 2px solid black;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+.cuadro{
+    border: 1px solid gray;
+    width: 30%;
+    margin: 10px;
+    padding: 5px;
+}
+.cuadro h3{
+    text-align: center;
+    color: var(--color4);
+}
+.cuadro img{
+    width: 30%;
+    display: block;
+    margin: auto;
+}
+.cuadro p{
+    width: 90%;
+    padding: 5px;
+    text-align:left;
+}
+.html{
+    border: 1px solid var(--color4);
+    background-color:var(--color1);
+}
+.css{
+    border: 1px solid var(--color4);
+    background-color: var(--color2);
+}
+.javascript{
+    border: 1px solid var(--color4);
+    background-color: var(--color3);
+}
+.rojo{
+    background-color: rgb(246, 243, 243);
+}
+.azul{
+    background-color: rgb(227, 238, 245);
+}
+.verde{
+    background-color: rgb(222, 238, 222);
+}
+.casa{
+    display: block;
+    margin: auto;
+    width: 300px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    box-shadow: 5px 5px 10px;
+
+}
+#pie{
+    text-align: center;
+    padding: 5px;
+    background-color:rgb(227, 238, 245);
+
+    border-style: solid;
+    border-left-width: 2px;
+    border-right-width: 2px;
+    border-top-width: 1px;
+    border-bottom-width: 4px;
+
+    border-radius: 5px;
+}
+
